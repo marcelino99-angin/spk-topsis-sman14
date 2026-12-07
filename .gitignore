@@ -1,0 +1,12 @@
+# Konfigurasi rahasia
+config/koneksi.php
+
+# Dependency
+vendor/
+node_modules/
+
+# Cache & log
+cache/
+*.log
+.DS_Store
+Thumbs.db

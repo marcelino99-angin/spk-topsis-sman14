@@ -1,0 +1,110 @@
+/* ============================================
+   Custom Style — SPK TOPSIS SMAN 14 Medan
+   ============================================ */
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f4f6f9;
+    font-size: 14px;
+}
+
+/* Navbar */
+.navbar.bg-primary {
+    background: linear-gradient(90deg, #1e3a8a 0%, #2563eb 100%) !important;
+}
+
+/* Sidebar */
+.sidebar {
+    min-height: calc(100vh - 64px);
+    background: #fff;
+    border-right: 1px solid #e5e7eb;
+}
+
+.sidebar .nav-link {
+    color: #4b5563;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    margin-bottom: 2px;
+    transition: all 0.15s;
+}
+
+.sidebar .nav-link:hover {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.sidebar .nav-link.active {
+    background: #2563eb;
+    color: #fff;
+    font-weight: 500;
+}
+
+.sidebar .nav-link i {
+    width: 20px;
+}
+
+/* Card */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.card-header {
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+    font-weight: 600;
+}
+
+/* Statistik Dashboard */
+.stat-card {
+    border-radius: 12px;
+    padding: 20px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+.stat-card .icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 60px;
+    opacity: 0.2;
+}
+.stat-card h3 {
+    font-size: 32px;
+    margin: 0;
+    font-weight: 700;
+}
+.stat-card p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 13px;
+}
+
+.bg-grad-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+.bg-grad-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.bg-grad-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.bg-grad-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+.bg-grad-5 { background: linear-gradient(135deg, #fa709a, #fee140); }
+
+/* Table */
+.table thead th {
+    background: #f9fafb;
+    font-weight: 600;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: #6b7280;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+/* Badge */
+.badge-pill {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 11.5px;
+}
